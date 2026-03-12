@@ -1,0 +1,14 @@
+{
+  "name": "portrait-prompt-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deployment-ready starter for Portrait Prompt Studio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
